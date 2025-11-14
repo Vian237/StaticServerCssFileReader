@@ -6,22 +6,6 @@ Prerequisites:
 - .NET 8 SDK installed
 - ngrok installed and authenticated (ngrok config add-authtoken ...)
 
-Add this project to Git (quick start):
-1. Create an empty repository on your Git host (GitHub/GitLab/Azure DevOps) and copy its URL.
-2. In a terminal at the project root (this folder), initialize and commit:
-   - git init -b main
-   - git add .
-   - git commit -m "Initial commit: StaticServer (dev-only)"
-3. Add the remote and push:
-   - HTTPS example: git remote add origin https://github.com/<you>/<repo>.git
-   - SSH example:   git remote add origin git@github.com:<you>/<repo>.git
-   - git push -u origin main
-
-Notes:
-- A .gitignore is included to avoid committing bin/, obj/, Rider/VS files, etc. If you had already committed those before adding .gitignore, untrack them:
-  - git rm -r --cached bin obj .vs .idea
-  - git commit -m "chore: stop tracking build and IDE files"
-
 Usage (macOS / Windows / Linux):
 1. Open a terminal at the repository root
 2. Start the static server pointing to a wwwroot:
